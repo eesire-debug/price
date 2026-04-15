@@ -1,0 +1,1 @@
+# price\n\nPrice comparison and affiliate tools for e-commerce.\n\nSee also:\n- [mcp-pricepeek](https://github.com/eesire-debug/mcp-pricepeek) — MCP server version\n- [mcp-bijia](https://github.com/eesire-debug/mcp-bijia) — Chinese version\n
